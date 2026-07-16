@@ -6,109 +6,166 @@
 <title>B096437YCK 健康检查报告</title>
 <style>
 * {margin:0;padding:0;box-sizing:border-box}
-body {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0a0a0a;color:#e2e8f0;padding:24px;max-width:900px;margin:0 auto}
-.card {background:#1a1a1a;border-radius:10px;padding:24px;margin-bottom:20px}
-h1 {font-size:1.5em;margin-bottom:4px}
-h2 {font-size:1.1em;color:#f97316;margin:20px 0 12px;border-bottom:1px solid #333;padding-bottom:8px}
-h3 {font-size:1em;margin:16px 0 8px;color:#94a3b8}
-.meta {color:#94a3b8;font-size:0.85em;margin-bottom:16px}
-.badge {display:inline-block;padding:6px 16px;border-radius:20px;font-size:0.9em;font-weight:600;color:#0a0a0a;background:#eab308}
-.stats {display:flex;gap:16px;margin:16px 0}
-.stat {padding:8px 16px;background:#262626;border-radius:8px;font-size:0.85em}
-.stat strong {color:#f97316}
-table {width:100%;border-collapse:collapse;background:#262626;border-radius:8px;overflow:hidden;margin:12px 0}
-th {background:#333;padding:10px 14px;text-align:left;font-weight:600;font-size:0.85em;color:#94a3b8}
-td {padding:10px 14px;border-bottom:1px solid #333;font-size:0.9em}
+body {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0a0a0a;color:#e2e8f0;padding:24px;max-width:960px;margin:0 auto}
+/* ── Header 七行 ── */
+.header {background:#1a1a1a;border-radius:12px;padding:28px 32px;margin-bottom:24px;border-top:3px solid #ea580c}
+.header-tagline {font-size:0.78em;color:#94a3b8;letter-spacing:0.5px;margin-bottom:4px}
+.header h1 {font-size:1.6em;font-weight:700;margin:4px 0;color:#fff}
+.header-desc {font-size:0.88em;color:#94a3b8;margin:6px 0}
+.header-info-line {display:flex;flex-wrap:wrap;gap:16px;font-size:0.78em;color:#64748b;margin-top:10px;padding-top:10px;border-top:1px solid #262626}
+.header-info-line span {display:inline-flex;align-items:center;gap:4px}
+.header .badge {display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.9em;font-weight:700;color:#0a0a0a;background:#eab308;margin:10px 0}
+.header .stats {display:flex;gap:12px;margin-top:8px}
+.header .stat {padding:6px 14px;background:#262626;border-radius:6px;font-size:0.82em;color:#94a3b8}
+.header .stat strong {color:#eab308}
+/* ── Section ── */
+.card {background:#1a1a1a;border-radius:10px;padding:24px 28px;margin-bottom:20px}
+.section-header {display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;border-bottom:1px solid #262626;padding-bottom:8px}
+.section-header h2 {font-size:1.05em;color:#f97316;margin:0;border:none;padding:0}
+/* ── Buttons ── */
+.btn-group {display:flex;gap:0}
+.btn-group button {background:#262626;color:#94a3b8;border:1px solid #333;padding:5px 12px;font-size:0.75em;cursor:pointer;transition:all .15s}
+.btn-group button:first-child {border-radius:6px 0 0 6px}
+.btn-group button:last-child {border-radius:0 6px 6px 0}
+.btn-group button:hover {background:#333;color:#f97316;border-color:#f97316}
+/* ── Table ── */
+table {width:100%;border-collapse:collapse;background:#262626;border-radius:8px;overflow:hidden}
+th {background:#333;padding:10px 14px;text-align:left;font-weight:600;font-size:0.82em;color:#94a3b8}
+td {padding:10px 14px;border-bottom:1px solid #333;font-size:0.88em}
 tr:last-child td {border-bottom:none}
+/* ── Footer ── */
+.footer {background:#1a1a1a;border-radius:10px;padding:20px 28px;margin-top:24px;text-align:center;font-size:0.75em;color:#64748b;border-top:2px solid #ea580c}
+.footer a {color:#f97316;text-decoration:none}
+.footer a:hover {text-decoration:underline}
+.copy-btn {background:none;border:1px solid #333;color:#94a3b8;padding:4px 10px;border-radius:4px;cursor:pointer;font-size:0.85em;margin-left:8px}
+.copy-btn:hover {border-color:#f97316;color:#f97316}
 .note {color:#94a3b8;font-size:0.85em}
-.section {margin-bottom:24px}
+.p {margin:6px 0;line-height:1.6}
+@media(max-width:640px){body{padding:12px}.header{padding:20px}.card{padding:16px 18px}.section-header{flex-direction:column;align-items:flex-start;gap:8px}}
 </style>
 </head>
 <body>
-<div class="card">
-    <h1>B096437YCK 健康检查报告</h1>
-    <p class="meta">Crocs Kid's Classic Clog (Little Kid/Big Kid/Toddler) | 2026-07-16 17:14 | amazon.com</p>
+
+<!-- ═══ Header ═══ -->
+<div class="header">
+    <div class="header-tagline">LISTING 健康检查报告</div>
+    <h1>B096437YCK</h1>
+    <div class="header-desc">Crocs Kid's Classic Clog (Little Kid/Big Kid/Toddler)</div>
     <span class="badge">🟡 需关注</span>
     <div class="stats">
-        <span class="stat">✅ 通过 <strong>5</strong></span>
+        <span class="stat">✅ 通过 <strong>5</strong>/8</span>
         <span class="stat">⚠️ 关注 <strong>3</strong></span>
         <span class="stat">❌ 异常 <strong>0</strong></span>
     </div>
+    <div class="header-info-line">
+        <span>📅 2026-07-16 17:41</span>
+        <span>🌐 amazon.com</span>
+        <span>📊 curl + BeautifulSoup</span>
+        <span>👤 Zach</span>
+        <button class="copy-btn" onclick="copyPageUrl()">📋 复制分享</button>
+    </div>
 </div>
 
-<div class="card">
-    <h2>逐项检查结果</h2>
-    <table>
-        <thead><tr><th>#</th><th>检查项</th><th>详情</th><th>备注</th></tr></thead>
-        <tbody><tr>
-            <td>1</td>
-            <td>✅ 页面可访问性</td>
-            <td>页面正常渲染，标题和核心元素可获取</td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td>⚠️ 价格与优惠</td>
-            <td>当前售价 $39..95，划线价 $16.99</td>
-            <td>价格格式异常，可能为多变体价格范围</td>
-        </tr><tr>
-            <td>3</td>
-            <td>⚠️ 卖家信息（Buy Box）</td>
-            <td>未能获取卖家信息（Sold by 字段为空）</td>
-            <td>JS 动态加载，建议手动检查 Buy Box</td>
-        </tr><tr>
-            <td>4</td>
-            <td>✅ 购物车状态</td>
-            <td>Add to Cart ✅ + Buy Now ✅（含多购买选项）</td>
-            <td>购物车功能正常</td>
-        </tr><tr>
-            <td>5</td>
-            <td>✅ 配送信息</td>
-            <td>预计送达 Friday, July 17，Prime ✅</td>
-            <td>配送正常，7 天内</td>
-        </tr><tr>
-            <td>6</td>
-            <td>✅ 类目与节点</td>
-            <td>Clothing, Shoes & Jewelry › Boys › Shoes › Clogs & Mules</td>
-            <td>请人工确认节点是否为期望类目</td>
-        </tr><tr>
-            <td>7</td>
-            <td>✅ BSR 排名</td>
-            <td>#5 in Clothing, Shoes & Jewelry | #1 in Boys' Clogs & Mules</td>
-            <td>BSR 数据正常</td>
-        </tr><tr>
-            <td>8</td>
-            <td>⚠️ 差评监控</td>
-            <td>首页评论未能抓取（JS 动态加载），总评分数 100,998，评分 未获取</td>
-            <td>建议手动打开页面确认首页差评</td>
-        </tr></tbody>
-    </table>
+<!-- ═══ 逐项检查 ═══ -->
+<div class="card" id="section-checks">
+    <div class="section-header"><h2>逐项检查结果</h2>
+        <div class="btn-group"><button onclick="downloadTableCSV('section-checks')">📥 下载 Excel</button><button onclick="downloadAllTables()">📥 下载全部表格</button></div>
+    </div>
+    <table><thead><tr><th>#</th><th>检查项</th><th>详情</th><th>备注</th></tr></thead><tbody><tr><td>1</td><td>✅ 页面可访问性</td><td>页面正常渲染，标题和核心元素可获取</td><td></td></tr><tr><td>2</td><td>⚠️ 价格与优惠</td><td>当前售价 $39..95，划线价 $16.99</td><td>价格格式异常，可能为多变体价格范围</td></tr><tr><td>3</td><td>⚠️ 卖家信息（Buy Box）</td><td>未能获取卖家信息（Sold by 字段为空）</td><td>JS 动态加载，建议手动检查 Buy Box</td></tr><tr><td>4</td><td>✅ 购物车状态</td><td>Add to Cart ✅ + Buy Now ✅（含多购买选项）</td><td>购物车功能正常</td></tr><tr><td>5</td><td>✅ 配送信息</td><td>预计送达 Friday, July 17，Prime ✅</td><td>配送正常，7 天内</td></tr><tr><td>6</td><td>✅ 类目与节点</td><td>Clothing, Shoes & Jewelry › Boys › Shoes › Clogs & Mules</td><td>请人工确认节点是否为期望类目</td></tr><tr><td>7</td><td>✅ BSR 排名</td><td>#5 in Clothing, Shoes & Jewelry | #1 in Boys' Clogs & Mules</td><td>BSR 数据正常</td></tr><tr><td>8</td><td>⚠️ 差评监控</td><td>首页评论未能抓取（JS 动态加载），总评分数 100,998，评分 未获取</td><td>建议手动打开页面确认首页差评</td></tr></tbody></table>
 </div>
 
-<div class="card">
-    <h2>BSR 排名</h2>
-    <table>
-        <thead><tr><th>层级</th><th>类目</th><th>排名</th></tr></thead>
-        <tbody><tr><td>大类</td><td>Clothing, Shoes & Jewelry</td><td>#5</td></tr><tr><td>子类1</td><td>Boys' Clogs & Mules</td><td>#1</td></tr></tbody>
-    </table>
+<!-- ═══ 价格明细 ═══ -->
+<div class="card" id="section-price">
+    <div class="section-header"><h2>价格明细</h2>
+        <div class="btn-group"><button onclick="downloadTableCSV('section-price')">📥 下载 Excel</button><button onclick="downloadAllTables()">📥 下载全部表格</button></div>
+    </div>
+    <table><thead><tr><th>项目</th><th>值</th></tr></thead><tbody><tr><td>当前售价</td><td>$39..95</td></tr><tr><td>划线价</td><td>$16.99</td></tr><tr><td>折扣</td><td>无</td></tr><tr><td>优惠券</td><td>无</td></tr><tr><td>S&S</td><td>无</td></tr></tbody></table>
 </div>
 
-<div class="card">
-    <h2>差评监控</h2>
-    <p>总评分：None 星（100,998 条评论）</p>
-    <p>首页差评数：0 条</p>
-    <p>差评趋势：首次检查，无历史对比基线</p>
+<!-- ═══ BSR ═══ -->
+<div class="card" id="section-bsr">
+    <div class="section-header"><h2>BSR 排名</h2>
+        <div class="btn-group"><button onclick="downloadTableCSV('section-bsr')">📥 下载 Excel</button><button onclick="downloadAllTables()">📥 下载全部表格</button></div>
+    </div>
+    <table><thead><tr><th>层级</th><th>类目</th><th>排名</th></tr></thead><tbody><tr><td>大类</td><td>Clothing, Shoes & Jewelry</td><td>#5</td></tr><tr><td>子类1</td><td>Boys' Clogs & Mules</td><td>#1</td></tr></tbody></table>
 </div>
 
+<!-- ═══ 差评 ═══ -->
 <div class="card">
-    <h2>搜索可见性</h2>
+    <div class="section-header"><h2>差评监控</h2></div>
+    <p class="p">总评分：未获取 星（100,998 条评论）</p>
+    <p class="p">首页差评数：0 条</p>
+    <p class="p">差评趋势：首次检查，无历史对比基线</p>
+</div>
+
+<!-- ═══ 搜索可见性 ═══ -->
+<div class="card">
+    <div class="section-header"><h2>搜索可见性</h2></div>
     <p class="note">未检查（未提供核心关键词）</p>
 </div>
-<div class="card"><h2>问题清单与行动建议</h2><table><thead><tr><th>优先级</th><th>问题</th><th>建议</th></tr></thead><tbody><tr><td>🟡</td><td>价格与优惠</td><td>手动确认实际价格</td></tr><tr><td>🟡</td><td>卖家信息（Buy Box）</td><td>手动查看 Buy Box 卖家</td></tr><tr><td>🟡</td><td>差评监控</td><td>手动查看首页差评</td></tr></tbody></table></div>
 
-<div class="card note" style="font-size:0.8em">
-    <p>数据来源：亚马逊官网 HTML 抓取（curl + BeautifulSoup）</p>
-    <p>报告时间：2026-07-16 17:14 | 结果仅代表检查时刻的页面快照</p>
-    <p>listing-health-checker v1.0.0 | Zach</p>
+<div class="card" id="section-issues">
+    <div class="section-header"><h2>问题清单与行动建议</h2>
+        <div class="btn-group"><button onclick="downloadTableCSV('section-issues')">📥 下载 Excel</button><button onclick="downloadAllTables()">📥 下载全部表格</button></div>
+    </div>
+    <table><thead><tr><th>优先级</th><th>问题</th><th>建议操作</th></tr></thead><tbody><tr><td>🟡 中</td><td>价格与优惠</td><td>手动确认实际价格</td></tr><tr><td>🟡 中</td><td>卖家信息（Buy Box）</td><td>手动查看 Buy Box 卖家</td></tr><tr><td>🟡 中</td><td>差评监控</td><td>手动查看首页差评</td></tr></tbody></table>
 </div>
+
+<!-- ═══ Footer ═══ -->
+<div class="footer">
+    <p>数据来源：亚马逊官网 HTML 抓取（curl + BeautifulSoup）</p>
+    <p>listing-health-checker v1.0.0 · 2026-07-16 17:41 · 结果仅代表检查时刻页面快照</p>
+    <p>共创者：<a href="https://dinzee.ai/creator/cmrkcsept026al1izsuesq4p3" target="_blank">Zach</a></p>
+</div>
+
+<script>
+function downloadTableCSV(sectionId) {
+    var section = document.getElementById(sectionId);
+    if(!section) return;
+    var table = section.querySelector('table');
+    if(!table) return;
+    var rows = table.querySelectorAll('tr');
+    var csv = [];
+    rows.forEach(function(row){
+        var cols = row.querySelectorAll('th,td');
+        var line = [];
+        cols.forEach(function(c){ line.push('"'+c.innerText.replace(/"/g,'""')+'"'); });
+        csv.push(line.join(','));
+    });
+    var blob = new Blob(['\uFEFF'+csv.join('\n')],{type:'text/csv;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = sectionId+'.csv'; a.click();
+    URL.revokeObjectURL(url);
+}
+function downloadAllTables() {
+    var sections = document.querySelectorAll('.card');
+    var allCsv = [];
+    sections.forEach(function(section){
+        var table = section.querySelector('table');
+        if(!table) return;
+        var title = section.querySelector('h2');
+        var titleText = title ? title.innerText : '';
+        if(titleText) allCsv.push('\n=== '+titleText+' ===');
+        var rows = table.querySelectorAll('tr');
+        rows.forEach(function(row){
+            var cols = row.querySelectorAll('th,td');
+            var line = [];
+            cols.forEach(function(c){ line.push('"'+c.innerText.replace(/"/g,'""')+'"'); });
+            allCsv.push(line.join(','));
+        });
+    });
+    var blob = new Blob(['\uFEFF'+allCsv.join('\n')],{type:'text/csv;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = 'B096437YCK_全部表格.csv'; a.click();
+    URL.revokeObjectURL(url);
+}
+function copyPageUrl() {
+    navigator.clipboard.writeText(window.location.href).then(function(){
+        alert('链接已复制！');
+    });
+}
+</script>
 </body>
 </html>
